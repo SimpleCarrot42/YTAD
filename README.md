@@ -2,9 +2,9 @@
 
 A small desktop GUI for downloading audio from YouTube videos.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![yt-dlp](https://img.shields.io/badge/yt--dlp-downloader-FF0033?style=flat-square)
-![License](https://img.shields.io/badge/license-MIT-6B7280?style=flat-square)
+![Python](https://img.shields.io/badge/Python-202020?style=flat-square&logo=python&logoColor=white)
+![yt-dlp](https://img.shields.io/badge/yt--dlp-downloader-202020?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-202020?style=flat-square)
 
 YTAD (YouTube Audio Downloading) is a desktop app that downloads the audio track of a YouTube video and saves it in the format and folder you choose. It uses `yt-dlp` under the hood and checks GitHub for a newer version on startup.
 
